@@ -1,0 +1,34 @@
+"""
+برنامج هندسي لحساب المساحات والأبعاد للأشكال الهندسية المختلفة.
+يخدم هذا البرنامج التطبيقات الهندسية الأساسية لتحديد مساحات الأشكال.
+"""
+
+def calculate_rectangle(length, width):
+    """حساب مساحة ومحيط المستطيل"""
+    area = length * width
+    perimeter = 2 * (length + width)
+    return area, perimeter
+
+def calculate_circle(radius):
+    """حساب مساحة ومحيط الدائرة"""
+    import math
+    area = math.pi * (radius ** 2)
+    circumference = 2 * math.pi * radius
+    return area, circumference
+
+if __name__ == "__main__":
+    print("--- نظام الحسابات الهندسية ---")
+    
+    # تجربة مستطيل
+    l, w = 10.0, 5.0
+    area_rec, per_rec = calculate_rectangle(l, w)
+    print(f"المستطيل [الطول: {l}, العرض: {w}]:")
+    print(f"  - المساحة = {area_rec}")
+    print(f"  - المحيط = {per_rec}")
+    
+    # تجربة دائرة
+    r = 7.0
+    area_cir, circ_cir = calculate_circle(r)
+    print(f"\nالدائرة [نصف القطر: {r}]:")
+    print(f"  - المساحة = {area_cir:.2f}")
+    print(f"  - المحيط = {circ_cir:.2f}")
